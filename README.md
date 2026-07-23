@@ -1,0 +1,1 @@
+# guide-tokyo-stay-in-kamata
